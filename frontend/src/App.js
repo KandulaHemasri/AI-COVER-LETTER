@@ -54,7 +54,7 @@ function App() {
         <textarea name="skills" placeholder="Key Skills" onChange={handleChange} required />
 
         <button type="submit" disabled={loading}>
-          {loading ? "Generating..." : "Generate"}
+          {loading ? "Generating... Wait for a few sec" : "Generate"}
         </button>
       </form>
 
